@@ -1,0 +1,64 @@
+.education{
+    padding:80px 8%;
+    background:#050816;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.education-card{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:25px;
+    padding:50px;
+    transition:.4s;
+}
+
+.education-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(59,130,246,.4);
+}
+
+.education-card h4{
+    color:#3B82F6;
+    letter-spacing:3px;
+}
+
+.education-card h2{
+    color:white;
+    font-size:48px;
+    margin:15px 0;
+}
+
+.education-card h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.degree{
+    color:#06B6D4;
+    font-weight:600;
+}
+
+.cgpa{
+    margin-top:20px;
+    color:#3B82F6;
+    font-size:20px;
+}
+
+.subjects{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    margin-top:30px;
+}
+
+.subjects span{
+    background:#3B82F6;
+    padding:10px 18px;
+    border-radius:30px;
+    color:white;
+}

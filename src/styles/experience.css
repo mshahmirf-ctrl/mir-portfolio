@@ -1,0 +1,276 @@
+.experience{
+padding:100px 8%;
+background:#050816;
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-heading span{
+display:inline-block;
+padding:8px 20px;
+background:rgba(78,222,255,.08);
+border:1px solid rgba(78,222,255,.25);
+border-radius:30px;
+color:#4EDEFF;
+font-size:13px;
+font-weight:600;
+letter-spacing:2px;
+margin-bottom:20px;
+}
+
+.section-heading h2{
+font-size:52px;
+font-family:"Space Grotesk",sans-serif;
+color:#fff;
+margin-bottom:18px;
+}
+
+.section-heading p{
+max-width:700px;
+margin:auto;
+color:#94A3B8;
+line-height:1.8;
+}
+
+.experience-wrapper{
+display:grid;
+grid-template-columns:1.4fr .9fr;
+gap:50px;
+align-items:start;
+}
+
+.timeline{
+position:relative;
+padding-left:45px;
+display:flex;
+flex-direction:column;
+gap:35px;
+}
+
+.timeline::before{
+content:"";
+position:absolute;
+left:18px;
+top:0;
+width:3px;
+height:100%;
+background:linear-gradient(#4EDEFF,#3B82F6);
+border-radius:50px;
+}
+
+.timeline-item{
+position:relative;
+display:flex;
+gap:22px;
+align-items:flex-start;
+}
+
+.timeline-icon{
+width:42px;
+height:42px;
+border-radius:50%;
+background:linear-gradient(135deg,#3B82F6,#4EDEFF);
+display:flex;
+justify-content:center;
+align-items:center;
+color:#fff;
+font-size:16px;
+position:absolute;
+left:-48px;
+top:28px;
+box-shadow:0 0 18px rgba(78,222,255,.45);
+z-index:5;
+}
+
+.timeline-content{
+width:100%;
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border-radius:22px;
+padding:28px;
+transition:.35s;
+}
+
+.timeline-content:hover{
+transform:translateY(-8px);
+border-color:#4EDEFF;
+box-shadow:0 0 30px rgba(78,222,255,.2);
+}
+
+.year{
+display:inline-block;
+padding:6px 14px;
+border-radius:20px;
+background:rgba(78,222,255,.08);
+border:1px solid rgba(78,222,255,.25);
+color:#4EDEFF;
+font-size:13px;
+font-weight:700;
+margin-bottom:18px;
+}
+
+.timeline-content h3{
+font-size:28px;
+color:#fff;
+margin-bottom:8px;
+font-family:"Space Grotesk",sans-serif;
+}
+
+.timeline-content h4{
+font-size:19px;
+color:#D1D5DB;
+margin-bottom:8px;
+}
+
+.timeline-content h5{
+font-size:14px;
+color:#4EDEFF;
+margin-bottom:15px;
+}
+
+.timeline-content p{
+color:#94A3B8;
+line-height:1.8;
+}
+
+.education-card{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(18px);
+border-radius:24px;
+padding:35px;
+position:sticky;
+top:120px;
+transition:.35s;
+}
+
+.education-card:hover{
+transform:translateY(-8px);
+border-color:#4EDEFF;
+box-shadow:0 0 30px rgba(78,222,255,.18);
+}
+
+.education-top{
+display:flex;
+align-items:center;
+gap:15px;
+margin-bottom:30px;
+}
+
+.education-icon{
+font-size:28px;
+color:#4EDEFF;
+}
+
+.education-top span{
+font-size:13px;
+letter-spacing:2px;
+color:#4EDEFF;
+}
+
+.education-top h2{
+font-size:38px;
+font-family:"Space Grotesk",sans-serif;
+color:#fff;
+margin-top:8px;
+}
+
+.education-card h3{
+font-size:24px;
+color:#fff;
+margin-bottom:12px;
+}
+
+.education-card h4{
+font-size:17px;
+color:#4EDEFF;
+margin-bottom:12px;
+}
+
+.education-card p{
+color:#CBD5E1;
+margin-bottom:15px;
+}
+
+.education-card h5{
+font-size:24px;
+color:#60A5FA;
+margin-bottom:30px;
+}
+
+.education-skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.education-skills span{
+padding:10px 18px;
+border-radius:30px;
+background:linear-gradient(135deg,#3B82F6,#4EDEFF);
+color:#fff;
+font-size:13px;
+font-weight:600;
+transition:.3s;
+}
+
+.education-skills span:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 22px rgba(78,222,255,.35);
+}
+
+@media(max-width:1100px){
+
+.experience-wrapper{
+grid-template-columns:1fr;
+gap:45px;
+}
+
+.education-card{
+position:static;
+}
+
+}
+
+@media(max-width:768px){
+
+.experience{
+padding:80px 5%;
+}
+
+.section-heading h2{
+font-size:38px;
+}
+
+.education-top h2{
+font-size:30px;
+}
+
+.timeline{
+padding-left:35px;
+}
+
+.timeline::before{
+left:14px;
+}
+
+.timeline-icon{
+left:-38px;
+width:36px;
+height:36px;
+font-size:14px;
+}
+
+.timeline-content{
+padding:22px;
+}
+
+.timeline-content h3{
+font-size:22px;
+}
+
+}
